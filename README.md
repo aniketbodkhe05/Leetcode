@@ -140,6 +140,7 @@
 | [0078-subsets](https://github.com/aniketbodkhe05/Leetcode/tree/main/0078-subsets/) | Medium |
 | [0191-number-of-1-bits](https://github.com/aniketbodkhe05/Leetcode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/aniketbodkhe05/Leetcode/tree/main/0231-power-of-two/) | Easy |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/aniketbodkhe05/Leetcode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |

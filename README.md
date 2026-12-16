@@ -76,6 +76,7 @@
 | [0137-single-number-ii](https://github.com/aniketbodkhe05/Leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/aniketbodkhe05/Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/aniketbodkhe05/Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0260-single-number-iii](https://github.com/aniketbodkhe05/Leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [0283-move-zeroes](https://github.com/aniketbodkhe05/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0867-transpose-matrix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/aniketbodkhe05/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -144,6 +145,7 @@
 | [0137-single-number-ii](https://github.com/aniketbodkhe05/Leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/aniketbodkhe05/Leetcode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/aniketbodkhe05/Leetcode/tree/main/0231-power-of-two/) | Easy |
+| [0260-single-number-iii](https://github.com/aniketbodkhe05/Leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/aniketbodkhe05/Leetcode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Trie
 | Problem Name | Difficulty |

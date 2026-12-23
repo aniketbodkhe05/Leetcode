@@ -8,6 +8,7 @@
 | [0075-sort-colors](https://github.com/aniketbodkhe05/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/aniketbodkhe05/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/aniketbodkhe05/Leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/aniketbodkhe05/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -80,6 +81,7 @@
 | [0169-majority-element](https://github.com/aniketbodkhe05/Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0260-single-number-iii](https://github.com/aniketbodkhe05/Leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [0283-move-zeroes](https://github.com/aniketbodkhe05/Leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0867-transpose-matrix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/aniketbodkhe05/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/aniketbodkhe05/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -109,6 +111,7 @@
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/aniketbodkhe05/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/aniketbodkhe05/Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
@@ -132,6 +135,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/aniketbodkhe05/Leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,5 +193,6 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->

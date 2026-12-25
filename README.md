@@ -71,6 +71,7 @@
 | [0001-two-sum](https://github.com/aniketbodkhe05/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0054-spiral-matrix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [0055-jump-game](https://github.com/aniketbodkhe05/Leetcode/tree/main/0055-jump-game/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/aniketbodkhe05/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/aniketbodkhe05/Leetcode/tree/main/0078-subsets/) | Medium |
@@ -172,6 +173,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/aniketbodkhe05/Leetcode/tree/main/0055-jump-game/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/aniketbodkhe05/Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -194,6 +196,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/aniketbodkhe05/Leetcode/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/aniketbodkhe05/Leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |

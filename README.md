@@ -23,6 +23,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/aniketbodkhe05/Leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/aniketbodkhe05/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +123,7 @@
 | [0007-reverse-integer](https://github.com/aniketbodkhe05/Leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0231-power-of-two](https://github.com/aniketbodkhe05/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/aniketbodkhe05/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [3894-traffic-signal-color](https://github.com/aniketbodkhe05/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,6 +135,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
+| [3894-traffic-signal-color](https://github.com/aniketbodkhe05/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |

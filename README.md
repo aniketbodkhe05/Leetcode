@@ -83,6 +83,7 @@
 | [0169-majority-element](https://github.com/aniketbodkhe05/Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0260-single-number-iii](https://github.com/aniketbodkhe05/Leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [0283-move-zeroes](https://github.com/aniketbodkhe05/Leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0435-non-overlapping-intervals](https://github.com/aniketbodkhe05/Leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/aniketbodkhe05/Leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [0867-transpose-matrix](https://github.com/aniketbodkhe05/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
@@ -114,6 +115,7 @@
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/aniketbodkhe05/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/aniketbodkhe05/Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0435-non-overlapping-intervals](https://github.com/aniketbodkhe05/Leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -178,6 +180,7 @@
 | ------- | ------- |
 | [0055-jump-game](https://github.com/aniketbodkhe05/Leetcode/tree/main/0055-jump-game/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/aniketbodkhe05/Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0435-non-overlapping-intervals](https://github.com/aniketbodkhe05/Leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -200,6 +203,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/aniketbodkhe05/Leetcode/tree/main/0055-jump-game/) | Medium |
+| [0435-non-overlapping-intervals](https://github.com/aniketbodkhe05/Leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/aniketbodkhe05/Leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |

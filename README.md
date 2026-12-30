@@ -21,6 +21,7 @@
 | [0125-valid-palindrome](https://github.com/aniketbodkhe05/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/aniketbodkhe05/Leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/aniketbodkhe05/Leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3894-traffic-signal-color](https://github.com/aniketbodkhe05/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -53,6 +54,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/aniketbodkhe05/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/aniketbodkhe05/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -95,6 +97,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/aniketbodkhe05/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aniketbodkhe05/Leetcode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -191,6 +194,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/aniketbodkhe05/Leetcode/tree/main/0169-majority-element/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aniketbodkhe05/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |

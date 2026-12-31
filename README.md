@@ -212,4 +212,8 @@
 | [0455-assign-cookies](https://github.com/aniketbodkhe05/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/aniketbodkhe05/Leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aniketbodkhe05/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/aniketbodkhe05/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
